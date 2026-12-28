@@ -1,4 +1,6 @@
 # Advibly MCP Server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-advibly-mcp-64dfec94/badge.svg)](https://www.tensorblock.co/mcp/servers/github-advibly-mcp-64dfec94)
+
 
 [Advibly](https://advibly.com) is an AI ad-creative platform. This remote MCP server lets any MCP-capable agent generate branded advertising creative end to end: on-brand image ads, video ads, UGC-style talking-actor videos, multi-slide carousels, voiceovers, and music, built on reusable brand and product context, with asset upload and retrieval.
 
